@@ -1,0 +1,17 @@
+# Secrets. Never relax these: this repo is public.
+.env
+.env.*
+!.template.env
+*.pem
+*.key
+
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
